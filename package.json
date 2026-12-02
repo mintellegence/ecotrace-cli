@@ -12,6 +12,9 @@
   "engines": {
     "node": ">=20.12"
   },
+  "bin": {
+    "ecotrace": "apps/ecotrace-cli/bin/ecotrace.mjs"
+  },
   "scripts": {
     "dev": "tsx apps/ecotrace-web/server.ts",
     "start": "tsx apps/ecotrace-web/server.ts",

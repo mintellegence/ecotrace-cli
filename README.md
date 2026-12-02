@@ -5,7 +5,7 @@ Shipping carbon auditor for e-commerce stores. It turns Shopify and WooCommerce 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](./LICENSE)
 [![Kiroween 2026: Skeleton Crew](https://img.shields.io/badge/Kiroween_2026-Skeleton_Crew-black.svg)](https://kiroween.devpost.com/)
 
-**Live demo:** https://ecotrace-cli.onrender.com · [CI](https://github.com/mintellegence/ecotrace-cli/actions) · [How Kiro was used](./docs/KIRO_WRITEUP.md)
+**Live demo:** https://ecotrace-cli.onrender.com · [Project guide](./docs/PROJECT_GUIDE.md) · [CI](https://github.com/mintellegence/ecotrace-cli/actions) · [How Kiro was used](./docs/KIRO_WRITEUP.md)
 
 <!-- Screenshot: save a capture of the Overview tab as docs/screenshot.png, then uncomment the next line.
 ![EcoTrace Overview: footprint, avoidable emissions and the order to change first](./docs/screenshot.png)
@@ -64,7 +64,7 @@ ecotrace-cli/
 │   └── ecotrace-web/          APP 2: signed webhook receiver + live dashboard
 ├── tests/                     Unit, property-based and HTTP security tests
 ├── examples/                  Sample CSV and Shopify JSON to try the CLI
-├── docs/                      Live-data guide, demo video script, Kiro write-up draft
+├── docs/                      Project guide, live-data guide, demo script, Kiro write-up, spec plan
 └── render.yaml                Render deployment blueprint
 ```
 
@@ -79,7 +79,10 @@ git clone https://github.com/mintellegence/ecotrace-cli.git
 cd ecotrace-cli
 npm install
 cp .env.example .env     # optional: set your warehouse location
+npm link                 # optional: adds an `ecotrace` command (run it from this folder)
 ```
+
+With `npm link`, `ecotrace audit …` and `npm run cli -- audit …` are the same thing. Full command reference: [docs/PROJECT_GUIDE.md](./docs/PROJECT_GUIDE.md#64-cli).
 
 ### App 1: CLI
 
