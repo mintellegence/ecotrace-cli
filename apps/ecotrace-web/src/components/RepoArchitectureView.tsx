@@ -92,7 +92,7 @@ export const RepoArchitectureView: React.FC = () => (
 │   └── ecotrace-web/          App 2: webhook receiver + dashboard
 ├── tests/                     unit + property-based tests
 ├── examples/                  sample CSV / JSON to try the CLI
-└── docs/                      live-data guide, demo script`}
+└── docs/                      project guide, live-data guide, spec plan`}
       </pre>
     </div>
   </div>

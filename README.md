@@ -5,7 +5,7 @@ Shipping carbon auditor for e-commerce stores. It turns Shopify and WooCommerce 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](./LICENSE)
 [![Kiroween 2026: Skeleton Crew](https://img.shields.io/badge/Kiroween_2026-Skeleton_Crew-black.svg)](https://kiroween.devpost.com/)
 
-**Live demo:** https://ecotrace-cli.onrender.com · [Project guide](./docs/PROJECT_GUIDE.md) · [CI](https://github.com/mintellegence/ecotrace-cli/actions) · [How Kiro was used](./docs/KIRO_WRITEUP.md)
+**Live demo:** https://ecotrace-cli.onrender.com · [Project guide](./docs/PROJECT_GUIDE.md) · [CI](https://github.com/mintellegence/ecotrace-cli/actions) · [How Kiro was used](#built-with-kiro)
 
 <!-- Screenshot: save a capture of the Overview tab as docs/screenshot.png, then uncomment the next line.
 ![EcoTrace Overview: footprint, avoidable emissions and the order to change first](./docs/screenshot.png)
@@ -64,7 +64,7 @@ ecotrace-cli/
 │   └── ecotrace-web/          APP 2: signed webhook receiver + live dashboard
 ├── tests/                     Unit, property-based and HTTP security tests
 ├── examples/                  Sample CSV and Shopify JSON to try the CLI
-├── docs/                      Project guide, live-data guide, demo script, Kiro write-up, spec plan
+├── docs/                      Project guide, live-data guide, spec plan
 └── render.yaml                Render deployment blueprint
 ```
 
@@ -167,7 +167,7 @@ The factors are representative values for comparing modes. They are not a certif
 | `hooks/` | tests on save, type check on save, security-review prompt, pre-write secret guard |
 | `agents/carbon-auditor.md` | read-only agent that audits an export via the CLI and explains it |
 
-The dashboard's **Kiro** tab shows these files live. Open the `ecotrace-cli` folder itself as your Kiro workspace so the hooks and steering apply. Details: [docs/KIRO_WRITEUP.md](./docs/KIRO_WRITEUP.md).
+The dashboard's **Kiro** tab shows these files live. Open the `ecotrace-cli` folder itself as your Kiro workspace so the hooks and steering apply. The plan for the next feature, built with Kiro's Spec mode, is in [docs/SPEC_HANDOFF.md](./docs/SPEC_HANDOFF.md).
 
 ## Security
 

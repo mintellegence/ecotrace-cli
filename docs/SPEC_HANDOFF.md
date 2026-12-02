@@ -52,7 +52,7 @@ Constraints:
 - Never present an estimate as exact; no claims of certified or GLEC-compliant factors.
 - Accessibility per tech.md (keyboard-operable drop zone with a file-input fallback and aria labels).
 - Write requirements in EARS with IDs (R6.x). Add fast-check property tests in tests/ that reference those IDs, e.g. savings never exceed current emissions, groups sorted by savings, group order counts sum to the number of orders that have an alternative, shares between 0 and 100.
-- Add a task to update README (Overview description) and docs/DEMO_VIDEO.md if the feature changes what is shown.
+- Add a task to update README (Overview description) and docs/PROJECT_GUIDE.md if the feature changes what is shown.
 ```
 
 ## 4. Review checklist
@@ -100,7 +100,7 @@ Open the pull request (title under about 70 characters so GitHub doesn't cut it)
 ecotrace verify https://ecotrace-cli.onrender.com
 ```
 
-## 7. Notes to capture for docs/KIRO_WRITEUP.md
+## 7. Notes to capture for the project write-up
 
 - What Kiro drafted that you changed, and why.
 - How Spec mode felt compared with chat-driven development.

@@ -57,7 +57,7 @@ apps/ecotrace-cli/   App 1: terminal tool
 apps/ecotrace-web/   App 2: webhook receiver + dashboard
 tests/               unit, property-based and HTTP security tests
 examples/            sample CSV and Shopify JSON
-docs/                this guide, live-data guide, demo script, Kiro write-up
+docs/                this guide, live-data guide, Spec mode plan
 ```
 
 ## 5. Status
@@ -169,5 +169,5 @@ npm run check    # lint + tests + build (what CI runs)
 ## 7. More
 
 - Real store data: [LIVE_DATA.md](./LIVE_DATA.md)
-- Demo video script: [DEMO_VIDEO.md](./DEMO_VIDEO.md)
-- How Kiro was used: [KIRO_WRITEUP.md](./KIRO_WRITEUP.md)
+- Security model: [SECURITY.md](../SECURITY.md)
+- How Kiro was used: [`/.kiro`](../.kiro) and the [README](../README.md#built-with-kiro); next feature plan: [SPEC_HANDOFF.md](./SPEC_HANDOFF.md)
